@@ -391,4 +391,5 @@ if __name__ == "__main__":
     if "--cli" in sys.argv:
         run_cli()
     else:
+        port = int(os.environ.get("PORT",8000))
         run_server()
